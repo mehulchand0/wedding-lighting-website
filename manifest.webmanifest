@@ -1,0 +1,20 @@
+{
+  "name": "Luma & Vow — Wedding Lighting",
+  "short_name": "Luma & Vow",
+  "description": "Thoughtful wedding, celebration and photoshoot lighting.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f2eb",
+  "theme_color": "#171613",
+  "categories": ["lifestyle", "photography"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
